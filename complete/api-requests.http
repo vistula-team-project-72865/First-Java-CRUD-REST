@@ -1,0 +1,41 @@
+### IntelliJ IDEA HTTP Client – open this file and click the green arrows.
+### Start the app first: ./mvnw spring-boot:run   (http://localhost:8080)
+
+### Application info
+GET http://localhost:8080/api/info
+
+### All customers
+GET http://localhost:8080/api/customers
+
+### Customer by id
+GET http://localhost:8080/api/customers/1
+
+### Filter by name (first or last name, case-insensitive)
+GET http://localhost:8080/api/customers?name=Bauer
+
+### Create customer -> 201 Created
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName": "John", "lastName": "Smith", "email": "john.smith@example.com"}
+
+### Update customer -> 200 OK
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{"firstName": "Jack", "lastName": "Bauer", "email": "jack.bauer@ctu.gov"}
+
+### Delete customer -> 204 No Content
+DELETE http://localhost:8080/api/customers/5
+
+### Error: customer does not exist -> 404 Not Found
+GET http://localhost:8080/api/customers/999
+
+### Error: invalid data -> 400 Bad Request
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName": "", "lastName": "Smith", "email": "not-an-email"}
+
+### Statistics (added by partner through a Pull Request)
+GET http://localhost:8080/api/customers/statistics
