@@ -17,14 +17,19 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
+import org.springframework.transaction.annotation.Transactional;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 import org.springframework.web.context.WebApplicationContext;
 
 /**
  * Tests the REST API through the full Spring context (real repository + H2),
  * sending HTTP requests with MockMvc (no real server needed).
+ * <p>
+ * {@code @Transactional}: every test runs in a transaction that is rolled back
+ * afterwards, so tests do not leave extra customers in the shared database.
  */
 @SpringBootTest
+@Transactional
 class CustomerRestControllerTests {
 
 	@Autowired
