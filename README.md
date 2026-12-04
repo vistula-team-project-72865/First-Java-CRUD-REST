@@ -128,16 +128,22 @@ On Windows PowerShell, use `curl.exe` instead of `curl`, or use the `.http` file
 
 ## Screenshots (`doc/`)
 
+The screenshots below were taken by the [`api-demo.yml`](.github/workflows/api-demo.yml) GitHub Actions workflow.
+It starts the real application jar on `localhost:8080`, sends each request, and saves the request and the response.
+The full text of every request and response is in [`doc/api-demo-transcript.md`](doc/api-demo-transcript.md).
+
 | What | File |
 |---|---|
-| Application running locally (GUI) | [doc/01-app-running.png](doc/01-app-running.png) |
-| GET all customers | [doc/02-get-all.png](doc/02-get-all.png) |
-| POST create customer (201) | [doc/03-post.png](doc/03-post.png) |
+| Application running (Vaadin GUI with sample data) | [doc/01-app-running.png](doc/01-app-running.png) |
+| GET /api/info | [doc/00-info.png](doc/00-info.png) |
+| GET all customers + GET by id (200) | [doc/02-get-all.png](doc/02-get-all.png) |
+| POST create customer (201 + Location) | [doc/03-post.png](doc/03-post.png) |
 | PUT update customer (200) | [doc/04-put.png](doc/04-put.png) |
-| DELETE customer (204) | [doc/05-delete.png](doc/05-delete.png) |
+| DELETE customer (204), then GET returns 404 | [doc/05-delete.png](doc/05-delete.png) |
 | Filtering by name | [doc/06-filter.png](doc/06-filter.png) |
-| Error response (404 / 400) | [doc/07-error.png](doc/07-error.png) |
-| Statistics endpoint | [doc/08-statistics.png](doc/08-statistics.png) |
+| Error responses (404 and 400 with field errors) | [doc/07-error.png](doc/07-error.png) |
+| Statistics endpoint | doc/08-statistics.png (added after the partner's Pull Request is merged) |
+| Customer created through the API is visible in the GUI | [doc/09-gui-shows-api-data.png](doc/09-gui-shows-api-data.png) |
 
 Screenshots of the original assignment are in [`doc/original-assignment/`](doc/original-assignment/).
 
@@ -148,4 +154,5 @@ Screenshots of the original assignment are in [`doc/original-assignment/`](doc/o
 
 ## Continuous integration
 
-GitHub Actions ([`.github/workflows/continuous-integration-build.yml`](.github/workflows/continuous-integration-build.yml)) builds the project and runs all tests on every push and Pull Request.
+- [`continuous-integration-build.yml`](.github/workflows/continuous-integration-build.yml) builds the project and runs all 22 tests on every push and Pull Request.
+- [`api-demo.yml`](.github/workflows/api-demo.yml) runs the application and refreshes the screenshots in `doc/`. Run it again from **Actions → Run app and capture API screenshots → Run workflow**, for example after the statistics PR is merged.
