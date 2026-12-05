@@ -142,14 +142,14 @@ The full text of every request and response is in [`doc/api-demo-transcript.md`]
 | DELETE customer (204), then GET returns 404 | [doc/05-delete.png](doc/05-delete.png) |
 | Filtering by name | [doc/06-filter.png](doc/06-filter.png) |
 | Error responses (404 and 400 with field errors) | [doc/07-error.png](doc/07-error.png) |
-| Statistics endpoint | doc/08-statistics.png (added after the partner's Pull Request is merged) |
+| Statistics endpoint (partner's PR #1) | [doc/08-statistics.png](doc/08-statistics.png) |
 | Customer created through the API is visible in the GUI | [doc/09-gui-shows-api-data.png](doc/09-gui-shows-api-data.png) |
 
 Screenshots of the original assignment are in [`doc/original-assignment/`](doc/original-assignment/).
 
 ## Team collaboration – Pull Requests
 
-- Partner's Pull Request merged into this repository (`GET /api/customers/statistics`): **TODO – add link**
+- Partner's Pull Request merged into this repository (`GET /api/customers/statistics`, student 73586): https://github.com/vistula-team-project-72865/First-Java-CRUD-REST/pull/1
 - My Pull Request merged into my partner's repository: **TODO – add link**
 
 ## Continuous integration
