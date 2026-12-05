@@ -150,7 +150,7 @@ Screenshots of the original assignment are in [`doc/original-assignment/`](doc/o
 ## Team collaboration – Pull Requests
 
 - Partner's Pull Request merged into this repository (`GET /api/customers/statistics`, student 73586): https://github.com/vistula-team-project-72865/First-Java-CRUD-REST/pull/1
-- My Pull Request merged into my partner's repository: **TODO – add link**
+- My Pull Request merged into my partner's repository (`GET /api/customers/statistics`, student 72865): https://github.com/vistula-team-project-73586/First-Java-CRUD-REST/pull/1
 
 ## Continuous integration
 
